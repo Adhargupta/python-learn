@@ -1,7 +1,7 @@
 from pymongo import MongoClient
 from bson import ObjectId
 
-client = MongoClient('mongodb+srv://Adhar:adhar921@cluster0.uohk9g3.mongodb.net')
+client = MongoClient('')
 
 db = client["pyhton"]
 video_collection = db["videos"]
